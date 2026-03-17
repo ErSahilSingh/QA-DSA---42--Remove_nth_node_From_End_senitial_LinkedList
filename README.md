@@ -1,0 +1,1 @@
+# QA-DSA---42--Remove_nth_node_From_End_senitial_LinkedList
